@@ -1,9 +1,26 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Chessproved</title><meta name="description" content="Chessproved — daily chess tactics.">
+<title>Chessproved: Daily Chess Puzzles and Chess Tactics for iPhone</title>
+<meta name="description" content="Daily chess puzzles and chess tactics in five minutes a day, matched to your level. Learn chess from the first move, castling and en passant included. Free on iPhone.">
+<meta name="keywords" content="chess puzzles, chess tactics, learn chess, daily chess puzzle, chess training, chess app, iPhone">
+<link rel="canonical" href="https://hkayalar.github.io/chessproved/">
+<meta name="theme-color" content="#f6efe6" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1410" media="(prefers-color-scheme: dark)">
+<meta name="apple-itunes-app" content="app-id=6837501194">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chessproved">
+<meta property="og:title" content="Chessproved: Daily Chess Puzzles and Chess Tactics">
+<meta property="og:description" content="Five minutes a day. Every move proved. Daily chess tactics matched to your level, plus lessons to learn chess from the first move.">
+<meta property="og:url" content="https://hkayalar.github.io/chessproved/">
+<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="tr_TR"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="it_IT">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Chessproved: Daily Chess Puzzles and Chess Tactics">
+<meta name="twitter:description" content="Five minutes a day. Every move proved. Daily chess tactics for iPhone, plus lessons to learn chess from the first move.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Chessproved","alternateName":"Chessproved: Chess Puzzles","description":"Daily chess puzzles and chess tactics in five minutes a day, matched to your level, with interactive lessons to learn chess: every piece, castling, en passant, promotion and checkmate.","operatingSystem":"iOS","applicationCategory":"GameApplication","applicationSubCategory":"Board","url":"https://hkayalar.github.io/chessproved/","downloadUrl":"https://apps.apple.com/app/id6837501194","installUrl":"https://apps.apple.com/app/id6837501194","inLanguage":["en","tr","es","fr","it"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
 <style>
-:root{--bg:#f6efe6;--card:#fffaf4;--ink:#2b1d14;--ink2:#6b5647;--accent:#8a4b2a;--line:#e6d8c8}
-@media (prefers-color-scheme:dark){:root{--bg:#1b1410;--card:#261c16;--ink:#f3e9df;--ink2:#bba894;--accent:#e0a074;--line:#3a2c22}}
+:root{--bg:#f6efe6;--card:#fffaf4;--ink:#2b1d14;--ink2:#6b5647;--accent:#8a4b2a;--line:#e6d8c8;--stamp:#c2362b}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1410;--card:#261c16;--ink:#f3e9df;--ink2:#bba894;--accent:#e0a074;--line:#3a2c22;--stamp:#ef7a6e}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
 main{max-width:680px;margin:0 auto;padding:32px 16px 64px}
 h1{font-family:"New York",ui-serif,Georgia,serif;font-size:2.2rem;line-height:1.15;margin:.2em 0}
@@ -18,11 +35,77 @@ nav.langs a.on{background:var(--accent);border-color:var(--accent);color:#fff}
 a{color:var(--accent)}.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:600;margin-top:8px}
 footer{margin-top:32px;font-size:.85rem;color:var(--ink2)}footer a{margin-right:14px}
 section[lang]:not(.on){display:none}
+.hero{position:relative;padding:8px 0 4px}
+.hero h1{font-size:clamp(2.2rem,8vw,3rem);max-width:13em}
+.lead{font-size:1.1rem;color:var(--ink);max-width:32em}
+.stamp{display:inline-block;margin:6px 0 10px;padding:3px 12px;border:3px solid var(--stamp);border-radius:6px;color:var(--stamp);font:800 .95rem/1.2 ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.18em;transform:rotate(-6deg);opacity:.9}
+.store{display:inline-flex;flex-direction:column;justify-content:center;min-height:52px;margin-top:14px;padding:7px 22px 8px;border-radius:12px;background:#000;color:#fff;text-decoration:none;border:1px solid #a6a6a6;line-height:1.1}
+.store small{font-size:.72rem;letter-spacing:.02em}.store b{font-size:1.35rem;font-weight:600;letter-spacing:-.01em}
+.store:focus-visible,nav.langs a:focus-visible,footer a:focus-visible{outline:3px solid var(--stamp);outline-offset:3px}
+.features{display:grid;gap:0;margin-top:22px}
+.features .card h2{font-family:"New York",ui-serif,Georgia,serif;font-size:1.25rem}
+.features .card h2::before{content:attr(data-n);display:inline-block;min-width:1.6em;color:var(--stamp);font:700 .95rem ui-monospace,"SF Mono",Menlo,monospace}
+@media (min-width:760px){main{max-width:880px}.features{grid-template-columns:repeat(3,1fr);gap:14px}.features .card{margin:0}}
 </style></head><body><main>
-<a class="brand" href="./"><span>♞</span>Chessproved</a>
-<nav class="langs"><a data-l="en" href="?lang=en">English</a><a data-l="tr" href="?lang=tr">Türkçe</a><a data-l="es" href="?lang=es">Español</a><a data-l="fr" href="?lang=fr">Français</a><a data-l="it" href="?lang=it">Italiano</a></nav>
-<section lang="en"><h1>Chessproved</h1><p>Daily chess puzzles & tactics</p><div class="card"><p><a href="support.html?lang=en">Support</a> · <a href="privacy.html?lang=en">Privacy Policy</a></p></div></section><section lang="tr"><h1>Chessproved</h1><p>Günlük satranç bulmacaları</p><div class="card"><p><a href="support.html?lang=tr">Destek</a> · <a href="privacy.html?lang=tr">Gizlilik Politikası</a></p></div></section><section lang="es"><h1>Chessproved</h1><p>Problemas de ajedrez diarios</p><div class="card"><p><a href="support.html?lang=es">Soporte</a> · <a href="privacy.html?lang=es">Política de privacidad</a></p></div></section><section lang="fr"><h1>Chessproved</h1><p>Problèmes d’échecs du jour</p><div class="card"><p><a href="support.html?lang=fr">Assistance</a> · <a href="privacy.html?lang=fr">Politique de confidentialité</a></p></div></section><section lang="it"><h1>Chessproved</h1><p>Scacchi: tattiche quotidiane</p><div class="card"><p><a href="support.html?lang=it">Supporto</a> · <a href="privacy.html?lang=it">Informativa sulla privacy</a></p></div></section>
-<footer></footer>
+<a class="brand" href="./"><span aria-hidden="true">♞</span>Chessproved</a>
+<nav class="langs" aria-label="Language"><a data-l="en" href="?lang=en" hreflang="en">English</a><a data-l="tr" href="?lang=tr" hreflang="tr">Türkçe</a><a data-l="es" href="?lang=es" hreflang="es">Español</a><a data-l="fr" href="?lang=fr" hreflang="fr">Français</a><a data-l="it" href="?lang=it" hreflang="it">Italiano</a></nav>
+
+<section lang="en"><div class="hero"><span class="stamp" aria-hidden="true">PROVED</span>
+<h1>Five minutes a day. Every move proved.</h1>
+<p class="lead">A short chess tactics session each day, matched to your level, with the reason behind every move. No account, no ads, and no lecture longer than the puzzle.</p>
+<a class="store" href="https://apps.apple.com/app/id6837501194" aria-label="Download Chessproved on the App Store"><small>Download on the</small><b>App Store</b></a>
+<p class="muted">Free on iPhone. Pro is optional.</p></div>
+<div class="features">
+<div class="card"><h2 data-n="1.">Daily puzzles, five minutes</h2><p>One theme a day, sized to you. It gets harder when you solve and kinder when you don’t. Miss one and it comes back for review, as good lessons do.</p></div>
+<div class="card"><h2 data-n="2.">Learn the moves</h2><p>New to the board? Short interactive lessons for every piece, plus the rules people argue about at club night: castling, en passant and promotion. Then check and checkmate.</p></div>
+<div class="card"><h2 data-n="3.">Progress and streak</h2><p>A daily streak, a training rating worked out from your own results, and a record of what you got wrong. Numbers don’t flatter. That’s why they’re useful.</p></div>
+</div></section>
+
+<section lang="tr"><div class="hero"><span class="stamp" aria-hidden="true">PROVED</span>
+<h1>Günde beş dakika. Her hamle kanıtlı.</h1>
+<p class="lead">Her gün seviyene göre kısa bir satranç taktik antrenmanı ve her hamlenin nedeni. Hesap yok, reklam yok, bulmacadan uzun nutuk yok.</p>
+<a class="store" href="https://apps.apple.com/tr/app/id6837501194" aria-label="Chessproved’u App Store’dan indirin"><small>App Store’dan</small><b>İndirin</b></a>
+<p class="muted">iPhone’da ücretsiz. Pro isteğe bağlı.</p></div>
+<div class="features">
+<div class="card"><h2 data-n="1.">Günlük bulmacalar, beş dakika</h2><p>Her gün tek bir tema, sana göre ayarlı. Çözdükçe zorlaşır, takıldığında yumuşar. Kaçırdığın bulmaca tekrar için geri gelir; iyi dersler hep öyle yapar.</p></div>
+<div class="card"><h2 data-n="2.">Taşların hareketleri</h2><p>Tahtaya yeni mi başladın? Her taş için kısa, etkileşimli dersler; kulüpte en çok tartışılan kurallar da dahil: rok, geçerken alma ve terfi. Sonra şah ve mat.</p></div>
+<div class="card"><h2 data-n="3.">İlerleme ve seri</h2><p>Günlük seri, kendi sonuçlarından hesaplanan antrenman puanı ve yanlış yaptıklarının kaydı. Rakamlar iltifat etmez; işe yaramalarının sebebi de bu.</p></div>
+</div></section>
+
+<section lang="es"><div class="hero"><span class="stamp" aria-hidden="true">PROVED</span>
+<h1>Cinco minutos al día. Cada jugada, demostrada.</h1>
+<p class="lead">Una sesión corta de táctica de ajedrez cada día, a tu nivel, con la razón de cada jugada. Sin cuenta, sin anuncios y sin sermones más largos que el problema.</p>
+<a class="store" href="https://apps.apple.com/es/app/id6837501194" aria-label="Descarga Chessproved en el App Store"><small>Descárgalo en el</small><b>App Store</b></a>
+<p class="muted">Gratis en iPhone. Pro es opcional.</p></div>
+<div class="features">
+<div class="card"><h2 data-n="1.">Problemas diarios, cinco minutos</h2><p>Un tema al día, a tu medida. Se pone más difícil cuando aciertas y más amable cuando no. Si fallas uno, vuelve para repasarlo, como hacen las buenas lecciones.</p></div>
+<div class="card"><h2 data-n="2.">Aprende los movimientos</h2><p>¿Empiezas desde cero? Lecciones cortas e interactivas para cada pieza y para las reglas que más se discuten en el club: el enroque, la captura al paso y la coronación. Después, jaque y jaque mate.</p></div>
+<div class="card"><h2 data-n="3.">Progreso y racha</h2><p>Una racha diaria, una puntuación de entrenamiento calculada con tus propios resultados y un registro de tus fallos. Los números no hacen cumplidos. Por eso sirven.</p></div>
+</div></section>
+
+<section lang="fr"><div class="hero"><span class="stamp" aria-hidden="true">PROVED</span>
+<h1>Cinq minutes par jour. Chaque coup, prouvé.</h1>
+<p class="lead">Une courte séance de tactique aux échecs chaque jour, à votre niveau, avec la raison de chaque coup. Pas de compte, pas de publicité, pas de sermon plus long que le problème.</p>
+<a class="store" href="https://apps.apple.com/fr/app/id6837501194" aria-label="Télécharger Chessproved dans l’App Store"><small>Télécharger dans</small><b>l’App Store</b></a>
+<p class="muted">Gratuit sur iPhone. Pro en option.</p></div>
+<div class="features">
+<div class="card"><h2 data-n="1.">Problèmes du jour, cinq minutes</h2><p>Un thème par jour, à votre mesure. Plus dur quand vous trouvez, plus clément quand vous séchez. Un problème raté revient en révision, comme toute bonne leçon.</p></div>
+<div class="card"><h2 data-n="2.">Apprendre les déplacements</h2><p>Vous débutez ? De courtes leçons interactives pour chaque pièce et pour les règles qui font débat au club : le roque, la prise en passant et la promotion. Puis l’échec et le mat.</p></div>
+<div class="card"><h2 data-n="3.">Progression et série</h2><p>Une série quotidienne, un score d’entraînement calculé à partir de vos propres résultats et la liste de vos erreurs. Les chiffres ne flattent pas. C’est pour ça qu’ils servent.</p></div>
+</div></section>
+
+<section lang="it"><div class="hero"><span class="stamp" aria-hidden="true">PROVED</span>
+<h1>Cinque minuti al giorno. Ogni mossa, dimostrata.</h1>
+<p class="lead">Una breve sessione di tattica scacchistica ogni giorno, al tuo livello, con il perché di ogni mossa. Niente account, niente pubblicità, niente prediche più lunghe del problema.</p>
+<a class="store" href="https://apps.apple.com/it/app/id6837501194" aria-label="Scarica Chessproved su App Store"><small>Scarica su</small><b>App Store</b></a>
+<p class="muted">Gratis su iPhone. Pro è facoltativo.</p></div>
+<div class="features">
+<div class="card"><h2 data-n="1.">Problemi quotidiani, cinque minuti</h2><p>Un tema al giorno, su misura per te. Più difficile quando risolvi, più indulgente quando sbagli. Un problema mancato torna per il ripasso, come fanno le buone lezioni.</p></div>
+<div class="card"><h2 data-n="2.">Impara le mosse</h2><p>Parti da zero? Brevi lezioni interattive per ogni pezzo e per le regole che fanno discutere al circolo: l’arrocco, la presa en passant e la promozione. Poi scacco e scacco matto.</p></div>
+<div class="card"><h2 data-n="3.">Progressi e serie</h2><p>Una serie quotidiana, un punteggio di allenamento calcolato dai tuoi risultati e l’elenco dei tuoi errori. I numeri non fanno complimenti. Per questo servono.</p></div>
+</div></section>
+
+<footer><section lang="en"><a href="support.html?lang=en">Support</a><a href="privacy.html?lang=en">Privacy Policy</a></section><section lang="tr"><a href="support.html?lang=tr">Destek</a><a href="privacy.html?lang=tr">Gizlilik Politikası</a></section><section lang="es"><a href="support.html?lang=es">Soporte</a><a href="privacy.html?lang=es">Política de privacidad</a></section><section lang="fr"><a href="support.html?lang=fr">Assistance</a><a href="privacy.html?lang=fr">Politique de confidentialité</a></section><section lang="it"><a href="support.html?lang=it">Supporto</a><a href="privacy.html?lang=it">Informativa sulla privacy</a></section></footer>
 </main>
 <script>
 (function(){var langs=["en", "tr", "es", "fr", "it"];var q=new URLSearchParams(location.search).get('lang');
